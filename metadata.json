@@ -1,0 +1,6 @@
+{
+  "name": "Signal Room",
+  "description": "Explore a twilight apartment investigation hub in 3D and solve five signal analysis, audio capture, field clarity, device forensics, and badge observation minigames.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
